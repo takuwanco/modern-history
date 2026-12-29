@@ -16,10 +16,10 @@ S15|米財務省外国資産管理室（OFAC）|JCPOA Implementation|2016年・2
 S16|米国立公文書館|Platt Amendment (1903)|1903年条約・2022年解説更新|冒頭の1901年からの経緯と条約第3条・第7条|https://www.archives.gov/milestone-documents/platt-amendment
 S17|フロリダ国際大学キューバ研究所|Chronology of U.S.–Cuba Relations|更新型年表・2025年まで参照|1898年以降、各章の対象年の項。特に1952〜62年、1980年、2014〜15年|https://ics.fiu.edu/us-cuba-relations/chronology-of-us-cuba-relations/index.html
 S18|ジョン・F・ケネディ大統領図書館|October 27, 1962|1962年の史料・展示年記載なし|10月27日夜の会談解説と米ソ首脳の書簡|https://microsites.jfklibrary.org/cmc/oct27/
-S20|国立公文書館アジア歴史資料センター|描かれた日清戦争「日清戦争とは」|展示年記載なし|下関条約、台湾と澎湖諸島の割譲|https://www.jacar.go.jp/exhibition/jacarbl-fsjwar-j/smart/about/index.html
+S20|国立公文書館アジア歴史資料センター|描かれた日清戦争「日清戦争とは」第4節 講和へ|展示年記載なし|「日清講和条約（下関条約）の締結」の（2）、台湾と澎湖諸島の割譲|https://www.jacar.go.jp/exhibition/jacarbl-fsjwar-j/smart/about/p004.html
 U01|ホロドモール研究教育センター（カナダ・ウクライナ研究所）|Holodomor Basic Facts|刊行年記載なし|1920年代の文化政策、集団化、徴発、農民の移動制限|https://holodomor.ca/resource/holodomor-basic-facts/
 U02|ウクライナ国立ホロドモール博物館|The History of the Holodomor|オンライン展示・2026年確認版|1932〜33年の食料押収と移動の制限|https://holodomormuseum.org.ua/en/the-history-of-the-holodomor/
-U04|Mark Kramer／Wilson Center|Why Did Russia Give Away Crimea Sixty Years Ago?|2014年|1944年の強制移住、1954年2月の決定、1991年の地位|https://www.wilsoncenter.org/publication/why-did-russia-give-away-crimea-sixty-years-ago
+U04|Mark Kramer／Wilson Center|Why Did Russia Give Away Crimea Sixty Years Ago?|2014年|1944年の強制移住、1945年の州への変更、1954年2月の移管決定、1991年の地位|https://www.wilsoncenter.org/publication/why-did-russia-give-away-crimea-sixty-years-ago
 U06|Encyclopædia Britannica|Ukraine — Independent Ukraine|2026年改訂版|1991年12月の住民投票と独立国家共同体|https://www.britannica.com/place/Ukraine/Independent-Ukraine
 U07|Encyclopædia Britannica|Ukraine — The Orange Revolution and the Yushchenko presidency|2026年改訂版|2004年決選投票と最高裁の判断、やり直し選挙|https://www.britannica.com/place/Ukraine/The-Orange-Revolution-and-the-Yushchenko-presidency
 U09|欧州連合理事会|EU opens accession negotiations with Ukraine|2024年6月25日|初の政府間会議と加盟交渉の開始、Background|https://www.consilium.europa.eu/en/press/press-releases/2024/06/25/eu-opens-accession-negotiations-with-ukraine/
@@ -55,17 +55,25 @@ T20|Encyclopædia Britannica|Taiwan since 2000|2026年改訂版|2000年の政権
 T21|Encyclopædia Britannica|Taiwan — The Ma Ying-jeou presidency|2026年改訂版|経済協議、2014年の学生運動|https://www.britannica.com/place/Taiwan/The-Ma-Ying-jeou-presidency
 T22|Encyclopædia Britannica|Taiwan — The Tsai Ing-wen presidency|2026年改訂版|両岸の対話と2022年の軍事演習|https://www.britannica.com/place/Taiwan/The-Tsai-Ing-wen-presidency
 T25|Encyclopædia Britannica|Chinese Revolution, 1911–1912|1998年初出・更新型|清の皇帝退位と中華民国の発足|https://www.britannica.com/event/Chinese-Revolution-1911-1912
-T26|Encyclopædia Britannica|Chinese Civil War|2018年初出・更新型|第二次大戦後の交渉決裂、南京占領と政府の移転|https://www.britannica.com/event/Chinese-Civil-War
+T26|Encyclopædia Britannica|Chinese Civil War|2018年初出・更新型|第二次大戦後の交渉決裂と内戦の再燃|https://www.britannica.com/event/Chinese-Civil-War
 T31|米国務省外交文書集|FRUS, 1977–1980, Vol. XIII, Document 171|1978年12月15日の電報|第11〜12段落、米国単独声明と米中国交樹立共同コミュニケの全文|https://history.state.gov/historicaldocuments/frus1977-80v13/d171
 T39|中華民国（台湾）外交部|立法院報告「我國參與聯合國策略之檢討」|2000年10月16日|総会決議2758号をめぐる認識と国連への参加についての台湾側の立場|https://www.mofa.gov.tw/News_Content.aspx?n=1020&s=95749
 T40|Bonnie S. Glaser、Jacques deLisle／German Marshall Fund|Exposing the PRC’s Distortion of UN General Assembly Resolution 2758|2024年4月30日|決議本文と中国政府の解釈を比較する論考。著者の見解|https://www.gmfus.org/news/exposing-prcs-distortion-un-general-assembly-resolution-2758-press-its-claim-over-taiwan
 T42|Wikipedia 英語版|Kinmen|2026年閲覧版|金門島の地図上の位置を示すための参照座標|https://en.wikipedia.org/wiki/Kinmen
 T43|台湾・国家人権博物館|White Terror Period|刊行年記載なし|白色テロ期の法令と政治事件。年表の1992年欄に金門・馬祖の軍政の廃止|https://www.nhrm.gov.tw/w/nhrmEN/White_Terror_Period
+T45|台湾・行政院の研究班／二二八事件記念基金会掲載|228 Incident（調査報告の英訳）|1992年報告|事件の背景、注9・10のインフレと食料価格、注15の密売たばこの取締り|https://www.228.org.tw/en/228-incident
+T46|李筱峰／Taipei Times、二二八事件記念基金会再掲|The 228 Incident|2004年2月28日|2月27日の取締り、28日の行政長官公署前の発砲、放送、3月8日の基隆への部隊到着|https://www.228.org.tw/en/the228incident
+T47|Encyclopædia Britannica|Chinese Civil War — Nationalist collapse and the establishment of the People’s Republic of China (1949)|2018年初出・更新型|南京の陥落、北京での中華人民共和国成立、年末の台北移転|https://www.britannica.com/event/Chinese-Civil-War/Nationalist-collapse-and-the-establishment-of-the-Peoples-Republic-of-China-1949
+T48|米国務省外交文書集|FRUS, 1958–1960, Vol. XIX, Document 41|1958年8月23日|冒頭と注1、沿岸の島々への激しい砲撃を伝える米国務長官の覚書|https://history.state.gov/historicaldocuments/frus1958-60v19/d41
+T49|米国務省外交文書集|FRUS, 1958–1960, Vol. XIX, Document 75|1958年9月8日|台北発の電報、第4段落の金門島での補給と砲撃の再開|https://history.state.gov/historicaldocuments/frus1958-60v19/d75
+T50|中華人民共和国・全国人民代表大会／新華社、新浪網掲載|反分裂国家法|2005年3月14日採択|第8条の三つの条件と非平和的手段。中国国内法の規定|https://news.sina.com.cn/c/2005-03-14/09396077697.shtml
+T51|CNN|U.S. Navy ships to sail near Taiwan|1996年3月10日|冒頭。台湾の総統選の投票日と台湾周辺への米海軍の派遣に関する同時代報道|https://edition.cnn.com/US/9603/us_china/
+T52|CNN|Ships of the U.S. Taiwan deployment|1996年3月13日|台湾周辺へ派遣される空母2隻と艦艇。派遣当時の報道|https://edition.cnn.com/WORLD/9603/china_taiwan/taiwan_ships/index.html
 I02|Saskia M. Gieling／Encyclopaedia Iranica|Iraq vii. Iran-Iraq War|2006年刊・2012年更新|第13巻 pp.572–581、1980年の侵攻、タンカー戦争と停戦|https://www.iranicaonline.org/articles/iraq-vii-iran-iraq-war/
 I03|Encyclopædia Britannica|Iranian Revolution|2026年改訂版|王政への反対勢力、抗議、ストライキと1979年の政変|https://www.britannica.com/event/Iranian-Revolution
 I04|Encyclopædia Britannica|Iran-Iraq War|2026年改訂版|国境紛争、1982年の転機、化学兵器使用、停戦|https://www.britannica.com/event/Iran-Iraq-War
 I09|米外交問題評議会（CFR）|U.S. Relations With Iran|2026年3月更新版|1953〜2025年6月の各項。米国の国王支援、戦争、制裁と交渉|https://www.cfr.org/timeline/us-relations-iran-1953-2023
-I10|国連安全保障理事会|Resolution 2231 (2015) on Iran Nuclear Issue|2015年決議・解説更新型|背景、JCPOA参加者、Implementation Day とIAEAの確認|https://main.un.org/securitycouncil/en/content/2231/background
+I10|国連安全保障理事会|Resolution 2231 (2015) on Iran Nuclear Issue|2015年決議・解説更新型|背景、JCPOA参加者、履行日とIAEAの確認、冒頭の2025年9月の再適用|https://main.un.org/securitycouncil/en/content/2231/background
 I16|欧州連合理事会|Iran’s nuclear agreement|2025年9月29日更新|米国離脱後の交渉、2025年9月の制裁再適用に関するEUの整理|https://www.consilium.europa.eu/en/policies/jcpoa-iran-restrictive-measures/
 I18|Encyclopædia Britannica|Iran — Wartime and nationalization of oil|2026年改訂版|第二次大戦中の占領、国王の交代と石油国有化|https://www.britannica.com/place/Iran/Wartime-and-nationalization-of-oil
 I19|Encyclopædia Britannica|Iran — The White Revolution|2026年改訂版|土地改革、教育支援、米国との関係と秘密警察|https://www.britannica.com/place/Iran/The-White-Revolution
@@ -73,17 +81,20 @@ I20|Encyclopædia Britannica|Iran — The Islamic republic|2026年改訂版|革�
 I21|Encyclopædia Britannica|Iran — Nuclear deal falters|2026年改訂版|米国離脱と2019年以降のイラン側の対応|https://www.britannica.com/place/Iran/Nuclear-deal-falters
 I22|Farhad Kazemi／Encyclopaedia Iranica|Anglo-Persian Oil Company|1985年刊・2017年更新|第2巻 pp.61–65、利権付与から英国政府の出資と国有化まで|https://www.iranicaonline.org/articles/anglo-persian-oil-company/
 I25|Encyclopædia Britannica|Abadan|2026年改訂版|都市の位置、石油精製業と戦災|https://www.britannica.com/place/Abadan
+I26|Helen Chapin Metz 編／米議会図書館の国別研究、Country Studies 再掲|Iran: A Country Study — The Coming of the Revolution|1987年版|冒頭の一党制導入と教育を受けた層の反発、末尾の1978年のストライキ|https://countrystudies.us/iran/21.htm
+I27|Helen Chapin Metz 編／米議会図書館の国別研究、Country Studies 再掲|Iran: A Country Study — The Bani Sadr Presidency|1987年版|米大使館人質事件の交渉とアルジェリアの仲介、1981年1月の解放|https://countrystudies.us/iran/25.htm
+I28|Helen Chapin Metz 編／米議会図書館の国別研究、Country Studies 再掲|Iran: A Country Study — The New Constitution|1987年版|1979年の二度の国民投票、草案の修正、大使館占拠と暫定政府首相の辞任|https://countrystudies.us/iran/24.htm
 C01|米国大統領府（オバマ政権の保存資料）|Statement by the President on the Re-Establishment of Diplomatic Relations with Cuba|2015年7月1日|大使館の再開と議会への禁輸解除の要請|https://obamawhitehouse.archives.gov/the-press-office/2015/07/01/statement-president-re-establishment-diplomatic-relations-cuba
 C02|米国大統領府（オバマ政権の保存資料）|Fact Sheet: Charting a New Course on Cuba|2014年12月17日|外交関係、家族訪問など渡航の許可区分に関する発表|https://obamawhitehouse.archives.gov/the-press-office/2014/12/17/fact-sheet-charting-new-course-cuba
 C03|米国務省歴史局|The Bay of Pigs Invasion and its Aftermath, April 1961–October 1962|刊行年記載なし|亡命者部隊、侵攻の失敗、米国によるその後の工作|https://history.state.gov/milestones/1961-1968/bay-of-pigs
 C04|米国務省歴史局|The Cuban Missile Crisis, October 1962|刊行年記載なし|海上隔離、二通の書簡、非公開の交渉と撤去|https://history.state.gov/milestones/1961-1968/cuban-missile-crisis
 C07|米国財務省|Treasury and Commerce Implement Changes to Cuba Sanctions Rules|2019年6月4日|Ending Group People-to-People Travel、対象と経過措置|https://home.treasury.gov/news/press-releases/sm700
 C08|米国財務省|Treasury Amends Regulations to Increase Support for the Cuban People and Independent Private Sector Entrepreneurs|2024年5月28日|民間事業者の定義と銀行口座の使用条件|https://home.treasury.gov/news/press-releases/jy2374
-C09|米外交問題評議会（CFR）|U.S.–Cuba Relations|2026年12月更新版|1959・1960・1992・2022・2025年1月と6月の項|https://www.cfr.org/timeline/us-cuba-relations
-C11|Encyclopædia Britannica|Cuban Revolution|2026年改訂版|バティスタ政権、モンカダ兵営と反政府運動|https://www.britannica.com/event/Cuban-Revolution
+C09|米外交問題評議会（CFR）|U.S.–Cuba Relations|2026年12月更新版|1959〜60年、1977年の利益代表部、1996年の禁輸、2014〜15年の交渉、2022年と2025年6月の項|https://www.cfr.org/timeline/us-cuba-relations
+C11|Encyclopædia Britannica|Cuban Revolution|2026年改訂版|バティスタの政権掌握と1954年の大統領選挙|https://www.britannica.com/event/Cuban-Revolution
 C12|ジョン・F・ケネディ大統領図書館|The Bay of Pigs|刊行年記載なし|作戦承認、空襲、上陸部隊と失敗の経過|https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs
 C13|米国務省歴史局|A Guide to the United States’ History of Recognition: Cuba|刊行年記載なし|1898年以降の概説、断交、利益代表部、2015年7月20日の国交回復|https://history.state.gov/countries/cuba
-C14|Migration Policy Institute|Cuban Immigrants in the United States|2023年版|移民政策の変遷、マリエルからの移民とフロリダへの定住|https://www.migrationpolicy.org/article/cuban-immigrants-united-states
+C14|Migration Policy Institute|Cuban Immigrants in the United States|2023年版|移民政策の変遷、キューバ系移民のフロリダへの定住|https://www.migrationpolicy.org/article/cuban-immigrants-united-states
 C15|Encyclopædia Britannica|Cuba since 1991|2026年改訂版|ソ連崩壊後の経済と1990年代の米国の制裁|https://www.britannica.com/place/Cuba/Cuba-since-1991
 C18|Encyclopædia Britannica|Bay of Pigs invasion|2026年改訂版|1961年4月の上陸、地形と作戦の失敗|https://www.britannica.com/event/Bay-of-Pigs-invasion
 C19|Encyclopædia Britannica|Cuban missile crisis|2026年改訂版|米ソの軍事関係、キューバへのミサイル配備|https://www.britannica.com/event/Cuban-missile-crisis
@@ -94,8 +105,22 @@ M2|Natural Earth|Populated Places, 1:10m|v5.1.2|都市の緯度と経度（パ�
 M3|Natural Earth|Rivers and Lake Centerlines, 1:50m|v5.0.0|主な河川の位置（パブリックドメイン）|https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/
 M4|Natural Earth|Lakes, 1:50m|v5.0.0|湖沼の位置（パブリックドメイン）|https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/
 C31|Encyclopædia Britannica|Cuba — National evolution and Soviet influence|2026年改訂版|社会主義体制、ソ連への経済依存と砂糖産業|https://www.britannica.com/place/Cuba/National-evolution-and-Soviet-influence
-C32|米国務省外交文書集|FRUS, 1958–1960, Cuba, Vol. VI, Document 551|1960年7月11日の書簡|米大統領から英首相へ。砂糖の輸入枠、ソ連の原油と製油所に関する米国側の認識|https://history.state.gov/historicaldocuments/frus1958-60v06/d551
+C32|米国務省外交文書集|FRUS, 1958–1960, Cuba, Vol. VI, Document 551|1960年7月11日の書簡|米大統領から英首相へ。農地改革と補償、砂糖の輸入枠、ソ連の原油と製油所に関する米国側の認識|https://history.state.gov/historicaldocuments/frus1958-60v06/d551
+U49|欧州理事会の構成員|Statement by the Members of the European Council|2022年9月30日|冒頭、ロシアが4州の「併合」を宣言した当日の欧州理事会メンバーの声明|https://www.consilium.europa.eu/en/press/press-releases/2022/09/30/statement-by-the-members-of-the-european-council/
+U50|欧州連合理事会|Ukraine — Path to EU membership|2026年12月更新版|EU membership application、2022年2月28日の加盟申請|https://www.consilium.europa.eu/en/policies/ukraine/
 U73|ロシア連邦／КонсультантПлюс収録|2014年3月21日連邦憲法的法律第6号・第3条|2014年制定・2024年改訂版|第1項と第2項。ロシアが「国境」と位置づけた陸上の境界。ロシア国内法上の主張を確認|https://www.consultant.ru/document/cons_doc_LAW_160618/d92e192aa049fbeacf328c05dedbcda6dce2c695/
 M5|Natural Earth|Admin 1 – States, Provinces, 1:10m|v5.1.1|クリミアの図。ISO 3166-2のUA区分を統合してウクライナの輪郭を作図。UA-43、UA-40とUA-65の位置を参照|https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/
 M6|Natural Earth|Terms of Use|公開年の記載なし|地図データの利用条件。パブリックドメインとして公開|https://www.naturalearthdata.com/about/terms-of-use/
 C46|米国務省外交文書集|FRUS, 1958–1960, Cuba, Vol. VI, Document 456|1960年2月18日の会議録|792頁と注2。ソ連との砂糖取引、1960年2月13日の貿易協定調印日|https://history.state.gov/historicaldocuments/frus1958-60v06/d456
+C47|Encyclopædia Britannica|Cuban Revolution — The rise of Castro and the outbreak of revolution|2026年改訂版|モンカダ兵営襲撃、山岳部と都市の反政府運動、1958年の大統領選挙と政権崩壊|https://www.britannica.com/event/Cuban-Revolution/The-rise-of-Castro-and-the-outbreak-of-revolution
+C50|ジョン・F・ケネディ大統領図書館|Letter From Chairman Khrushchev to President Kennedy, October 27, 1962|1962年10月27日|米国務省英訳。トルコの米国ミサイルをめぐるソ連の提案|https://microsites.jfklibrary.org/cmc/oct27/doc4.html
+C52|ジョン・F・ケネディ大統領図書館|October 28, 1962|1962年の史料・展示年記載なし|モスクワ放送を通じたミサイル撤去の発表|https://microsites.jfklibrary.org/cmc/oct28/
+C55|米国務省外交文書集|FRUS, 1961–1963, Cuban Missile Crisis and Aftermath, Vol. XI, Document 95|1962年10月27日|公表されたケネディの返信。第1・2項の撤去、再搬入防止、不侵攻の条件|https://history.state.gov/historicaldocuments/frus1961-63v11/d95
+C57|米国財務省|Fact Sheet: Treasury and Commerce Announce Regulatory Amendments to the Cuba Sanctions|2015年1月15日|翌16日の発効、Travel の項。既存の渡航目的12区分と包括許可の条件|https://home.treasury.gov/news/press-releases/jl9740
+C59|米国大統領府|Fact Sheet: President Donald J. Trump Strengthens the Policy of the United States Toward Cuba|2025年6月30日|対象企業との金融取引、例外と観光渡航禁止の執行方針|https://www.whitehouse.gov/fact-sheets/2025/06/fact-sheet-president-donald-j-trump-strengthens-the-policy-of-the-united-states-toward-cuba/
+C65|米国務省外交文書集|FRUS, 1961–1963, Cuban Missile Crisis and Aftermath, Vol. XI, Document 84|1962年10月26日|ソ連から米国に送られた書簡。キューバに対する不侵攻の提案|https://history.state.gov/historicaldocuments/frus1961-63v11/d84
+C70|Karen Juanita Carrillo／HISTORY|The Mariel Boatlift: How Cold War Politics Drove Thousands of Cubans to Florida in 1980|2020年9月28日・2025年5月28日更新|家族を迎えにフロリダから来た船と乗り込んだ人々|https://www.history.com/articles/mariel-boatlift-castro-carter-cold-war
+C74|Manuel Franco ほか／The BMJ|Population-wide weight loss and regain in relation to diabetes burden and cardiovascular mortality in Cuba 1980-2010: repeated cross sectional surveys and ecological comparison of secular trends|2013年4月9日|Introduction の燃料と食料の不足、公共交通の縮小と徒歩・自転車への移行|https://www.bmj.com/content/346/bmj.f1515
+C75|ジョン・F・ケネディ大統領図書館|October 16, 1962|1962年の史料・展示年記載なし|大統領への偵察写真の報告と選択肢の検討|https://microsites.jfklibrary.org/cmc/oct16/
+C78|ジョン・F・ケネディ大統領図書館|Interdiction of the Delivery of Offensive Weapons to Cuba|1962年10月23日|大統領布告第3504号。10月24日の発効と対象となる兵器・資材|https://microsites.jfklibrary.org/cmc/oct23/doc4.html
+C80|Encyclopædia Britannica|Mariel boatlift|2026年改訂版|1980年4〜10月の出国者数、移住の背景とマイアミへの定住|https://www.britannica.com/topic/Mariel-boatlift

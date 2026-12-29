@@ -11,14 +11,16 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
-from library import OUT, chapters, courses, sources, terms
+from library import OUT, chapters, courses, panel_image, refs, sources, terms
 
 
 class Page(HTMLParser):
-    def __init__(self, path):
+    def __init__(self, path, root):
         super().__init__()
-        self.path = path
+        self.path = path.relative_to(root)
         self.links = []
+        self.panel_images = []
+        self.panel_links = []
         self.ids = set()
         self.labels = set()
         self.counts = Counter()
@@ -32,7 +34,7 @@ class Page(HTMLParser):
             self.error(f"unresolved control labels {self.labels - self.ids}")
 
     def error(self, message):
-        raise ValueError(f"{self.path.relative_to(OUT)}:{self.getpos()[0]} {message}")
+        raise ValueError(f"{self.path}:{self.getpos()[0]} {message}")
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -51,6 +53,11 @@ class Page(HTMLParser):
             self.error("image missing alt, src or dimensions")
         if tag == "a" and "href" not in attrs:
             self.error("link has no destination")
+        if tag == "a" and "panel-art" in attrs.get("class", "").split():
+            self.panel_links.append(attrs["href"])
+        # Thumbnails and the initially hidden dialog use empty alternative text.
+        if tag == "img" and attrs["src"].startswith("../assets/panels/") and attrs["alt"]:
+            self.panel_images.append((attrs["src"], attrs["alt"]))
         for key in ("href", "src"):
             if key in attrs:
                 self.links.append((attrs[key], tag))
@@ -76,7 +83,7 @@ def check_bundle(root: Path):
     for path in root.rglob("*"):
         if path.is_symlink() or path.is_file() and path.name != ".nojekyll" and not path.stat().st_size:
             raise ValueError(f"symlink or empty file: {path}")
-    parsed = {(root / p).resolve(): Page(root / p) for p in sorted(pages)}
+    parsed = {(root / p).resolve(): Page(root / p, root) for p in sorted(pages)}
     references = set()
     backlinks = set()
     resources = set()
@@ -116,6 +123,13 @@ def check_bundle(root: Path):
             page.error(f"sections missing: {ids - page.ids}")
         if page.classes["panel"] != len(ch["panels"]) or page.classes["flow"] != len(ch["relations"]):
             page.error("missing illustrations or relationship diagram")
+        expected_panels = [
+            (panel_image(ch, i, "../"), panel[3]) for i, panel in enumerate(ch["panels"], 1)
+        ]
+        if page.panel_images != expected_panels or page.panel_links != [p[0] for p in expected_panels]:
+            page.error("panel order, description or enlargement link differs from the manuscript")
+        if not refs(ch["basis"]) or any(not refs(body) for _, body in ch["story"]):
+            page.error("comic background or story paragraph missing a source")
         if not all("ref-" + key in page.ids for key in ch["sources"]):
             page.error("source list incomplete")
     art = {f"assets/panels/{key}-{i}.webp" for key in chapters for i in range(1, 7)}
