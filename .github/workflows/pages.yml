@@ -1,0 +1,51 @@
+name: Build and deploy history lessons
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the manuscript and illustrations
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Build and check all pages
+        run: |
+          python3 scripts/build.py
+          python3 scripts/check.py
+      - name: Upload public files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check the Pages configuration
+        uses: actions/configure-pages@v6
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
