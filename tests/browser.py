@@ -128,6 +128,13 @@ def reader_test(page, base):
     expect(page.locator(".sources[open] li:target")).to_be_visible()
     page.locator(".prevnext .next").click()
     expect(page).to_have_url(base + "russia-ukraine/collectivization.html")
+    # Scrolling directly to the previous-chapter link starts lazy thumbnail requests.
+    # Decode them before navigating away so WebKit can finish displaying the images.
+    related = page.locator("#related")
+    related.scroll_into_view_if_needed()
+    thumbnails = related.locator("img")
+    expect(thumbnails.first).to_be_visible()
+    thumbnails.evaluate_all("images => Promise.all(images.map(image => image.decode()))")
     page.locator(".prevnext .prev").click()
     expect(page).to_have_url(base + CHAPTER)
     page.locator(".prevnext .prev").click()
