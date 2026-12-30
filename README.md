@@ -6,7 +6,15 @@
 
 ![カメラを手にする記者と各地の街並み](assets/art/hero.webp)
 
-## GitHub Pages で公開する
+## 公開サイトを更新する
+
+[歴史の交差点を開く](https://takuwanco.github.io/modern-history/) ・ [公開処理の履歴](https://github.com/takuwanco/modern-history/actions/workflows/pages.yml)
+
+原稿や画像を変更して `main` にプッシュすると、GitHub Actions が教材を生成し、検査に合格したファイルだけを公開します。検査でエラーが出たときは、公開中の版がそのまま残ります。
+
+公開元が `gh-pages` の `/ (root)` のときは、公開ジョブがこのブランチを更新して Pages のビルドをリクエストします。`gh-pages` の直接編集は次の公開で上書きされます。公開元が **GitHub Actions** のときは、同じ生成物を直接デプロイします。どちらの方式でも、追加の個人用アクセストークンは不要です。
+
+## 別のリポジトリで GitHub Pages を使う
 
 配布用と編集用のどちらか一方を使います。公開用のファイルだけを置く場合は方法 A、今後も原稿や図版を更新する場合は方法 B が便利です。
 

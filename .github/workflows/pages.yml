@@ -15,6 +15,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      source: ${{ steps.pages.outputs.source }}
     steps:
       - name: Check out the manuscript and illustrations
         uses: actions/checkout@v7
@@ -28,12 +33,23 @@ jobs:
         run: |
           python3 scripts/build.py
           python3 scripts/check.py
+      - name: Check the configured publishing source
+        if: github.ref == 'refs/heads/main'
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '
+            if .build_type == "workflow" then "workflow"
+            elif .build_type == "legacy" and .source.branch == "gh-pages" and .source.path == "/" then "gh-pages"
+            else error("Expected GitHub Actions or gh-pages at the repository root") end')
+          echo "source=$source" >> "$GITHUB_OUTPUT"
       - name: Upload public files
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.source == 'workflow'
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -44,8 +60,46 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check the Pages configuration
-        uses: actions/configure-pages@v6
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  publish-branch:
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.source == 'gh-pages'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: bundle
+      - name: Publish the checked files and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          latest=$(gh api "$repo/git/ref/heads/main" --jq .object.sha)
+          if [[ "$latest" != "$GITHUB_SHA" ]]; then
+            echo "A newer revision is already on main, skipping this deployment."
+            exit 0
+          fi
+
+          mkdir public
+          tar -xf bundle/artifact.tar -C public
+          test -s public/index.html
+          touch public/.nojekyll
+          git -C site --work-tree="$PWD/public" add -fA
+          git -C site config user.name 'github-actions[bot]'
+          git -C site config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C site commit --allow-empty -m "Publish lessons from $GITHUB_SHA"
+          git -C site push origin HEAD:gh-pages
+
+          # A push authenticated with GITHUB_TOKEN does not trigger a Pages build.
+          gh api --method POST "$repo/pages/builds"
