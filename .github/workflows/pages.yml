@@ -80,7 +80,7 @@ jobs:
         with:
           name: github-pages
           path: bundle
-      - name: Publish the checked files and request a Pages build
+      - name: Publish the checked files to gh-pages
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -101,5 +101,14 @@ jobs:
           git -C site commit --allow-empty -m "Publish lessons from $GITHUB_SHA"
           git -C site push origin HEAD:gh-pages
 
-          # A push authenticated with GITHUB_TOKEN does not trigger a Pages build.
+          # Some repositories queue a Pages build on push, others need an explicit request.
+          revision=$(git -C site rev-parse HEAD)
+          for delay in 2 4 8; do
+            sleep "$delay"
+            queued=$(gh api "$repo/pages/builds/latest" --jq .commit)
+            if [[ "$queued" == "$revision" ]]; then
+              echo "Pages has already picked up $revision."
+              exit 0
+            fi
+          done
           gh api --method POST "$repo/pages/builds"
